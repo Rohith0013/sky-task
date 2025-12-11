@@ -1,0 +1,46 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 30px;
+    background: white;
+
+    border-bottom: 1px solid white;
+    position: sticky;
+    top: 0;
+}
+
+
+.logo {
+    height: 45px;
+}
+
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+
+
+.search-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.menu {
+    width: 100%;
+}
+
+.menu img {
+    width: 1400px;
+}
